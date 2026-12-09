@@ -1,4 +1,4 @@
-# Revisão normativa dos fluxogramas — versão 2026.1
+# Revisão normativa dos fluxogramas — versões 2026.1 e 2026.2
 
 Minuta do **fluxo municipal de atendimento** a crianças e adolescentes vítimas ou testemunhas de violência do Município de Acará/PA, a ser submetida ao CMDCA para aprovação por resolução. O próprio Decreto 9.603/2018 (art. 9º) prevê que o comitê de gestão colegiada da rede funcione **preferencialmente no âmbito do Conselho de Direitos da Criança e do Adolescente** e que defina o fluxo de atendimento.
 
@@ -56,8 +56,42 @@ Estes pontos são operacionais e cabe à rede municipal defini-los (Decreto 9.60
 - Serviço de referência para o atendimento emergencial: hoje consta o **Hospital Municipal de Acará**.
 - Referência para violência sexual: hoje consta o **Centro Integrado ParáPaz Santa Casa** (Belém), incluindo como será garantido o transporte.
 - Serviço responsável pela escuta especializada: hoje consta o **CREAS/PAEFI**.
-- Composição do **comitê de gestão colegiada** e a periodicidade do monitoramento.
+- Representantes (titulares e suplentes) do **comitê de gestão colegiada** e a periodicidade do monitoramento. A composição por órgãos já está fixada na Resolução CMDCA nº 012/2026, art. 4º.
 
 ## Fontes de conferência
 
 A rede deste ambiente bloqueia o acesso direto ao Planalto, à Câmara e ao CNJ. Os textos foram conferidos por buscas com o texto literal dos dispositivos, em bases como Planalto, Câmara, normas.leg.br, Modelo Inicial, Jusbrasil, JurisHand, Ministério da Saúde e Agência Pará, e pelo *Roteiro para acompanhamento da implementação da Lei 13.431/2017* (CAOIJ/MPPA, 2021), que transcreve integralmente o art. 13 da Lei 13.431, os arts. 10 e 11 do Decreto 9.603 e os arts. 13, 56 e 245 do ECA. Recomenda-se uma última leitura do texto final da resolução contra o Planalto antes da publicação.
+
+## Revisão 2026.2 (08/12/2026, para a reunião do comitê de 09/12/2026)
+
+### Comitê já instituído
+
+A **Resolução CMDCA de Acará nº 012, de 09/04/2026**, instituiu o Comitê Municipal de Gestão Colegiada da Rede de Cuidado e de Proteção Social das Crianças e dos Adolescentes Vítimas ou Testemunhas de Violência. Pontos usados no site:
+
+- art. 2º: o comitê **define e pactua** o fluxo (inclusive responsabilidades e profissionais de referência), institui e acompanha **grupos intersetoriais de casos**, monitora, propõe capacitações e elabora plano de ação e cronograma;
+- art. 3º, parágrafo único: compartilhamento de informações com sigilo;
+- art. 4º: composição (CMDCA, Conselho Tutelar, Secretarias de Assistência Social, Saúde e Educação, Segurança Pública/Polícia Civil ou Militar, MP, Judiciário, Defensoria e outros órgãos do SGD), com suplentes;
+- art. 5º: implantação em até 60 dias e plano de trabalho em até 120 dias, **contados da publicação**. A data de publicação não consta da cópia conferida; se a publicação foi em abril de 2026, os dois prazos já venceram.
+
+### Normas conferidas nesta revisão (texto oficial, 08/12/2026)
+
+| Norma | Dispositivos | Uso |
+|-------|--------------|-----|
+| Lei 14.344/2022 | arts. 14, 15, 16, 20, 21 e 26 | Afastamento do agressor (judicial em sede de comarca), decisão em 24h, legitimados, medidas que obrigam o agressor, crime de omissão de comunicação |
+| ECA | arts. 13, §2º; 130 (red. Lei 15.240/2025); 136, XV a XVII; 241-B, §§ 2º e 3º; 245 | Primeira infância, afastamento cautelar, atribuições do CT, guarda do material para comunicação, infração administrativa |
+| Lei 13.431/2017 | arts. 11, 12 (§§ 1º e 3º), 13, 14 (§1º), 18, 19 e 21 | Depoimento direto ao juiz, afastamento do acusado da sala, integralidade e contrarreferência, coleta de vestígios, plano individual e familiar, medidas na fase policial |
+| Decreto 9.603/2018 | arts. 9º (I a III), 19, §4º, 25 e 28 a 30 | Profissional de referência, grupo de casos, protocolo de oitiva, modelo de registro e compartilhamento |
+| CPP | art. 158, parágrafo único, II | Prioridade do corpo de delito |
+| Lei 15.211/2025 | art. 27 | Remoção e comunicação pelas plataformas |
+
+### Alterações
+
+- **Fluxograma 1:** afastamento do agressor e medidas protetivas antes do acolhimento (Etapa 3); antecipação de prova também pelo CT; plano individual e familiar, primeira infância e seguimento em saúde (Etapa 4); corpo de delito nos ramos de emergência e urgência; medidas protetivas em 24h (Etapa 6); comitê da Resolução 012/2026 e grupo de casos (Etapa 7); dever de comunicar (Etapa 1); novas linhas na tabela de prazos.
+- **Fluxograma 2:** criança testemunha; antecipação de prova no ramo "Não"; depoimento direto ao juiz e afastamento do acusado da sala; modelo de registro da escuta; protocolo marcado como a definir.
+- **Fluxograma 3:** medidas do art. 21 da Lei 13.431 e protetivas da Lei 14.344 no Passo 6; corpo de delito; guarda do material digital (art. 241-B, §§ 2º e 3º) e remoção pelas plataformas; quadro sobre adolescente apontado como autor.
+- **Pauta:** quadro da Resolução 012/2026, roteiro da reunião, temas 13 a 21, perguntas por órgão; ajustes nos temas 4, 5, 9, 10 e 12.
+
+### A confirmar
+
+- **Prazo de notificação no SINAN das violências que não são sexuais.** A Lista Nacional vigente é a Portaria GM/MS nº 10.175/2026; a tabela do anexo não pôde ser lida com segurança. Marcado como "A confirmar" na tabela de prazos do Fluxograma 1.
+- Protocolo de entrevista do depoimento especial (tema 9).
